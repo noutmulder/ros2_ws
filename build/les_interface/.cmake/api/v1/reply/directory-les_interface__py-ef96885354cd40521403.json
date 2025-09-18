@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "les_interface__py",
+		"source" : "/home/nout/ros2_ws/build/les_interface/les_interface__py"
+	}
+}

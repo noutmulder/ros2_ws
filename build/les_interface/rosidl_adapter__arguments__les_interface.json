@@ -1,0 +1,6 @@
+{
+  "package_name": "les_interface",
+  "non_idl_tuples": [
+    "/home/nout/ros2_ws/src/les_interface:action/TemplateA.action"
+  ]
+}

@@ -1,0 +1,17 @@
+[  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[  2%] Built target ament_cmake_python_copy_les_interface
+Traceback (most recent call last):
+  File "/opt/ros/jazzy/lib/rosidl_generator_type_description/rosidl_generator_type_description", line 21, in <module>
+    from rosidl_generator_type_description import generate_type_hash
+ModuleNotFoundError: No module named 'rosidl_generator_type_description'
+gmake[2]: *** [CMakeFiles/les_interface__rosidl_generator_type_description.dir/build.make:75: rosidl_generator_type_description/les_interface/action/TemplateA.json] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:215: CMakeFiles/les_interface__rosidl_generator_type_description.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+running egg_info
+writing les_interface.egg-info/PKG-INFO
+writing dependency_links to les_interface.egg-info/dependency_links.txt
+writing top-level names to les_interface.egg-info/top_level.txt
+reading manifest file 'les_interface.egg-info/SOURCES.txt'
+writing manifest file 'les_interface.egg-info/SOURCES.txt'
+[  2%] Built target ament_cmake_python_build_les_interface_egg
+gmake: *** [Makefile:146: all] Error 2

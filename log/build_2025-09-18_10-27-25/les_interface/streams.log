@@ -1,0 +1,38 @@
+[0.016s] Invoking command in '/home/nout/ros2_ws/build/les_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com HISTTIMEFORMAT=%F %T /usr/bin/cmake /home/nout/ros2_ws/src/les_interface -DCMAKE_INSTALL_PREFIX=/home/nout/ros2_ws/install/les_interface
+[0.097s] -- The C compiler identification is GNU 13.3.0
+[0.196s] -- The CXX compiler identification is GNU 13.3.0
+[0.224s] -- Detecting C compiler ABI info
+[0.348s] -- Detecting C compiler ABI info - done
+[0.363s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.364s] -- Detecting C compile features
+[0.364s] -- Detecting C compile features - done
+[0.380s] -- Detecting CXX compiler ABI info
+[0.525s] -- Detecting CXX compiler ABI info - done
+[0.541s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.541s] -- Detecting CXX compile features
+[0.542s] -- Detecting CXX compile features - done
+[0.545s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.709s] -- Found Python3: /usr/local/bin/python3.11 (found version "3.11.9") found components: Interpreter 
+[0.833s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.839s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.918s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.983s] -- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[1.002s] [31mCMake Error at CMakeLists.txt:11 (find_package):
+[1.002s]   By not providing "Findles_interface.cmake" in CMAKE_MODULE_PATH this
+[1.002s]   project has asked CMake to find a package configuration file provided by
+[1.002s]   "les_interface", but CMake did not find one.
+[1.003s] 
+[1.003s]   Could not find a package configuration file provided by "les_interface"
+[1.003s]   with any of the following names:
+[1.003s] 
+[1.003s]     les_interfaceConfig.cmake
+[1.003s]     les_interface-config.cmake
+[1.003s] 
+[1.003s]   Add the installation prefix of "les_interface" to CMAKE_PREFIX_PATH or set
+[1.003s]   "les_interface_DIR" to a directory containing one of the above files.  If
+[1.003s]   "les_interface" provides a separate development package or SDK, be sure it
+[1.003s]   has been installed.
+[1.003s] 
+[1.003s] [0m
+[1.004s] -- Configuring incomplete, errors occurred!
+[1.012s] Invoked command in '/home/nout/ros2_ws/build/les_interface' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com HISTTIMEFORMAT=%F %T /usr/bin/cmake /home/nout/ros2_ws/src/les_interface -DCMAKE_INSTALL_PREFIX=/home/nout/ros2_ws/install/les_interface

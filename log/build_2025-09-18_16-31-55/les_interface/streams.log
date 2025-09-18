@@ -1,0 +1,19 @@
+[0.014s] Invoking command in '/home/nout/ros2_ws/build/les_interface': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com HISTTIMEFORMAT=%F %T /usr/bin/cmake --build /home/nout/ros2_ws/build/les_interface -- -j16 -l16
+[0.088s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[0.101s] [  2%] Built target ament_cmake_python_copy_les_interface
+[0.122s] Traceback (most recent call last):
+[0.122s]   File "/opt/ros/jazzy/lib/rosidl_generator_type_description/rosidl_generator_type_description", line 21, in <module>
+[0.122s]     from rosidl_generator_type_description import generate_type_hash
+[0.123s] ModuleNotFoundError: No module named 'rosidl_generator_type_description'
+[0.128s] gmake[2]: *** [CMakeFiles/les_interface__rosidl_generator_type_description.dir/build.make:75: rosidl_generator_type_description/les_interface/action/TemplateA.json] Error 1
+[0.128s] gmake[1]: *** [CMakeFiles/Makefile2:215: CMakeFiles/les_interface__rosidl_generator_type_description.dir/all] Error 2
+[0.128s] gmake[1]: *** Waiting for unfinished jobs....
+[0.351s] running egg_info
+[0.353s] writing les_interface.egg-info/PKG-INFO
+[0.353s] writing dependency_links to les_interface.egg-info/dependency_links.txt
+[0.353s] writing top-level names to les_interface.egg-info/top_level.txt
+[0.359s] reading manifest file 'les_interface.egg-info/SOURCES.txt'
+[0.359s] writing manifest file 'les_interface.egg-info/SOURCES.txt'
+[0.415s] [  2%] Built target ament_cmake_python_build_les_interface_egg
+[0.417s] gmake: *** [Makefile:146: all] Error 2
+[0.421s] Invoked command in '/home/nout/ros2_ws/build/les_interface' returned '2': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com HISTTIMEFORMAT=%F %T /usr/bin/cmake --build /home/nout/ros2_ws/build/les_interface -- -j16 -l16

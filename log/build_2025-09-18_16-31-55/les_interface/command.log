@@ -1,0 +1,2 @@
+Invoking command in '/home/nout/ros2_ws/build/les_interface': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com HISTTIMEFORMAT=%F %T /usr/bin/cmake --build /home/nout/ros2_ws/build/les_interface -- -j16 -l16
+Invoked command in '/home/nout/ros2_ws/build/les_interface' returned '2': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com HISTTIMEFORMAT=%F %T /usr/bin/cmake --build /home/nout/ros2_ws/build/les_interface -- -j16 -l16

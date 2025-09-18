@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/opt/ros/jazzy/lib/rosidl_generator_type_description/rosidl_generator_type_description", line 21, in <module>
+    from rosidl_generator_type_description import generate_type_hash
+ModuleNotFoundError: No module named 'rosidl_generator_type_description'
+gmake[2]: *** [CMakeFiles/les_interface__rosidl_generator_type_description.dir/build.make:75: rosidl_generator_type_description/les_interface/action/TemplateA.json] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:215: CMakeFiles/les_interface__rosidl_generator_type_description.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake: *** [Makefile:146: all] Error 2

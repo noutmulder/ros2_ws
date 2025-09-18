@@ -1,0 +1,17 @@
+[31mCMake Error at CMakeLists.txt:10 (find_package):
+  By not providing "Findles_interface.cmake" in CMAKE_MODULE_PATH this
+  project has asked CMake to find a package configuration file provided by
+  "les_interface", but CMake did not find one.
+
+  Could not find a package configuration file provided by "les_interface"
+  with any of the following names:
+
+    les_interfaceConfig.cmake
+    les_interface-config.cmake
+
+  Add the installation prefix of "les_interface" to CMAKE_PREFIX_PATH or set
+  "les_interface_DIR" to a directory containing one of the above files.  If
+  "les_interface" provides a separate development package or SDK, be sure it
+  has been installed.
+
+[0m

@@ -1,0 +1,2 @@
+Invoking command in '/home/nout/ros2_ws/build/les_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com HISTTIMEFORMAT=%F %T /usr/bin/cmake /home/nout/ros2_ws/src/les_pkg -DCMAKE_INSTALL_PREFIX=/home/nout/ros2_ws/install/les_pkg
+Invoked command in '/home/nout/ros2_ws/build/les_pkg' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com HISTTIMEFORMAT=%F %T /usr/bin/cmake /home/nout/ros2_ws/src/les_pkg -DCMAKE_INSTALL_PREFIX=/home/nout/ros2_ws/install/les_pkg
